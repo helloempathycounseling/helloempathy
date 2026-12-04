@@ -6,6 +6,7 @@
   <title>Hello Empathy Counseling | Therapist in Baltimore, MD and Maryland telehealth</title>
   <meta name="description" content="Counseling for adults and minors with Namika Zaman Mahmoodi, LCPC. Support for anxiety, addiction and life transitions. In person in Baltimore and by telehealth across Maryland.">
   <link rel="canonical" href="https://helloempathycounseling.com/">
+  <link rel="icon" type="image/svg+xml" href="assets/brand/icon.svg">
   <link rel="icon" type="image/png" href="assets/brand/favicon.png">
   <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
   <meta name="theme-color" content="#254532">
@@ -16,7 +17,6 @@
   <meta property="og:image" content="https://helloempathycounseling.com/assets/brand/share.jpg">
   <meta property="og:url" content="https://helloempathycounseling.com/">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="preload" href="assets/fonts/oswald-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script>document.documentElement.className = 'js';</script>
   <link rel="stylesheet" href="css/style.css">
@@ -41,7 +41,7 @@
   <header class="site-header">
     <nav class="site-nav" aria-label="Main">
       <a href="index.html" class="nav-logo" aria-label="Hello Empathy Counseling, home">
-        <img src="assets/brand/logo-on-dark.png" alt="Hello Empathy Counseling" width="243" height="52">
+        <img src="assets/brand/logo-on-light.svg" alt="Hello Empathy Counseling" width="204" height="52">
       </a>
       <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
@@ -51,7 +51,7 @@
         <li><a href="services.html">Services</a></li>
         <li><a href="resources.html">Resources</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a href="contact.html" class="btn btn-gold">Request a free consultation</a></li>
+        <li><a href="contact.html" class="btn">Request a free consultation</a></li>
       </ul>
     </nav>
   </header>
@@ -59,8 +59,9 @@
   <main id="main">
 
     <!-- Top section -->
-    <section class="hero on-green" aria-labelledby="hero-heading">
-      <div class="container hero-inner">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-panel on-green">
+      <div class="hero-inner">
         <div class="hero-text">
           <h1 id="hero-heading">Hello. You don't have to figure this out alone.</h1>
           <p class="lead">I'm Namika, a counselor in Baltimore. I offer a warm, private space to work through anxiety, addiction and life's harder moments, at your pace.</p>
@@ -73,6 +74,7 @@
           <img class="portrait" src="assets/images/namika.jpg" alt="Namika Zaman Mahmoodi, LCPC" width="720" height="1080" fetchpriority="high">
           <figcaption><strong>Namika Zaman Mahmoodi, LCPC</strong><br>Licensed Clinical Professional Counselor</figcaption>
         </figure>
+      </div>
       </div>
     </section>
 
@@ -108,7 +110,7 @@
     <!-- Quote -->
     <section class="quote-band" aria-label="In Namika's words">
       <div class="container">
-        <img src="assets/brand/mark-gold.png" alt="" width="72" height="72" loading="lazy">
+        <img src="assets/brand/mark.svg" alt="" width="150" height="137" loading="lazy">
         <blockquote>
           <p>Empathy isn't a technique. It's the ground we stand on together.</p>
           <cite>Namika Mahmoodi, LCPC</cite>
@@ -122,7 +124,8 @@
         <div class="split-main stack">
           <h2 id="about-heading">Meet Namika</h2>
           <p>I'm a Licensed Clinical Professional Counselor with graduate training in Clinical Psychology from Johns Hopkins University. I have spent my career working with adults and minors across Baltimore.</p>
-          <p>Counseling isn't about being told what to do. It's about having a thoughtful, nonjudgmental partner to help you understand yourself more clearly and move forward with greater confidence.</p>
+          <!-- DRAFT (Namika): the next paragraph is a placeholder written for her. Replace with her own words. -->
+          <p>I became a counselor because I have seen what changes when a person finally feels heard. Most people who come to me are not broken. They are tired, or stuck, or carrying something alone that was never meant to be carried alone. I listen first. Then we work out the next step together.</p>
           <a href="about.html" class="btn btn-quiet">More about me and how I work</a>
         </div>
         <ul class="credentials split-side" aria-label="Credentials">
@@ -157,9 +160,15 @@
       <div class="container">
         <h2 id="steps-heading">How starting works</h2>
         <ol class="steps">
-          <li><h3>Send an email</h3><p>Tell me a little about what you are looking for. I reply within one to two business days.</p></li>
-          <li><h3>Free consultation call</h3><p>A brief call to answer your questions and see if it feels like a good fit. No commitment required.</p></li>
-          <li><h3>First session</h3><p>We meet in person or online, and start wherever you are.</p></li>
+          <li><h3>Send an email</h3>
+            <div class="vignette" aria-hidden="true"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>To: Namika</span><span class="chip chip-gold">Consultation request</span><span class="chip">A few good times to talk</span></div>
+            <p>Tell me a little about what you are looking for. I reply within one to two business days.</p></li>
+          <li><h3>Free consultation call</h3>
+            <div class="vignette" aria-hidden="true"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h3l1.5 5-2 1.5a12 12 0 0 0 6 6l1.5-2 5 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg>A brief call</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Your questions answered</span><span class="chip chip-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>No commitment</span></div>
+            <p>A brief call to answer your questions and see if it feels like a good fit. No commitment required.</p></li>
+          <li><h3>First session</h3>
+            <div class="vignette" aria-hidden="true"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.800 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>In person in Baltimore</span><span class="chip chip-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="m16 10 5-3v10l-5-3"/></svg>Online across Maryland</span></div>
+            <p>We meet in person or online, and start wherever you are.</p></li>
         </ol>
       </div>
     </section>
@@ -218,7 +227,7 @@
   <footer>
     <div class="container footer-inner">
       <div class="footer-about">
-        <img src="assets/brand/logo-on-dark.png" alt="Hello Empathy Counseling" width="206" height="44" loading="lazy">
+        <img src="assets/brand/logo-on-dark.svg" alt="Hello Empathy Counseling" width="180" height="46" loading="lazy">
         <p>Namika Zaman Mahmoodi, LCPC<br>
         Counseling for adults and minors. In person in Baltimore, and by telehealth across Maryland.<br>
         <a href="mailto:helloempathycounseling@gmail.com">helloempathycounseling@gmail.com</a></p>

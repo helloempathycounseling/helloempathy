@@ -8,8 +8,8 @@ The website for Hello Empathy Counseling — a static site hosted on **GitHub Pa
 - `404.html` — not-found page
 - `css/style.css` — site styles
 - `js/main.js` — mobile navigation toggle
-- `assets/brand/` — logos (`logo-on-light.png` for the header, `logo-on-dark.png` for the footer), favicon, share image and brand notes
-- `assets/fonts/` — the two typefaces (Oswald for headings, Outfit for text), stored with the site
+- `assets/brand/` — vector logos (`logo-on-light.svg` for the header, `logo-on-dark.svg` for the footer, `mark.svg` for the heart alone), favicon, share image and brand notes
+- `assets/fonts/` — the site typeface (Outfit), stored with the site
 - `assets/images/` — site photography (`namika.jpg` is the web-sized headshot)
 - `CONTENT-TODO.md` — content still needed from Namika
 
@@ -42,3 +42,5 @@ The site deploys automatically from the `main` branch via GitHub Pages. The cust
 - No frameworks or build steps.
 - Mobile-friendly and accessible.
 - Contact uses a plain `mailto:` link — no server required.
+
+- `_headers` tells search engines to ignore the Cloudflare preview address (`pages.dev`). It does not affect the real domain.
