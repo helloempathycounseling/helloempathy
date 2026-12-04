@@ -39,7 +39,8 @@ Then open `http://localhost:8000`.
 
 ## Deployment
 
-- **Live site:** Cloudflare Pages publishes the `site/` folder of the `main` branch to helloempathycounseling.com. A push to `main` is live in about a minute.
-- **Previews:** any other branch gets its own preview address under `helloempathy.pages.dev`, so changes can be checked before they go to `main`.
+- **Live site:** Cloudflare Pages publishes the `site/` folder of the `redesign-daylight` branch to helloempathycounseling.com. A push to that branch is live in about a minute. (Planned: switch this to `main` once GitHub Pages is turned off. See `CONTENT-TODO.md`.)
+- **Previews:** any other branch gets its own preview address under `helloempathy.pages.dev`.
+- **www:** a Cloudflare redirect rule sends `www.helloempathycounseling.com` to the address without `www`.
 - **Domain and email:** DNS is managed in Cloudflare (IONOS is still the registrar). `contact@` and `namika@` are forwarded to the practice Gmail by Cloudflare Email Routing.
 - Cloudflare serves pages without the `.html` ending (`/about`), which is why the page addresses in each page head and in `sitemap.xml` are written that way. Links between pages keep `.html` so local preview works.

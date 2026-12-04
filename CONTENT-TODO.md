@@ -38,11 +38,16 @@ The site works without any of these. Each one has a matching
 - [ ] Whether the practice email is on a plan suitable for client email
 
 ## Site backlog (for Rizwan)
-Done Dec 4, 2026: DNS moved to Cloudflare (free plan; IONOS is still the registrar).
-contact@ and namika@helloempathycounseling.com forward to the practice Gmail.
-namika@ is the default sending address in Gmail. The site shows the contact@ address.
+Done Dec 4, 2026:
+- DNS moved to Cloudflare (free plan; IONOS is still the registrar).
+- contact@ and namika@helloempathycounseling.com forward to the practice Gmail.
+  namika@ is the default sending address in Gmail. The site shows the contact@ address.
+- Hosting moved to Cloudflare Pages. The site files now live in `site/`.
 
-3. Move hosting from GitHub Pages to Cloudflare Pages
-4. Turn off GitHub Pages and make the repo private
-5. Move the site files into their own folder so project notes are never published
-6. Transfer the domain registration from IONOS (renewal is August 20, 2027)
+Still to do:
+1. On or after Dec 6, 2026: turn off GitHub Pages, make the repo private, bring `main`
+   up to date and make it the branch Cloudflare publishes. This waits two days because
+   some networks keep sending visitors to the old GitHub copy for up to 48 hours after
+   a nameserver change, and turning GitHub off sooner would show them an error page.
+   Until then, do not change `main`: GitHub still serves the old layout from it.
+2. Transfer the domain registration from IONOS (renewal is August 20, 2027)
