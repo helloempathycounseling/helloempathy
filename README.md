@@ -15,7 +15,7 @@ The website for Hello Empathy Counseling. A plain static site: no frameworks, no
 
 ## Editing common things
 
-- **Contact email** — search all pages for `helloempathycounseling@gmail.com` (it is in the footer and the closing section of each page, and on `contact.html`).
+- **Contact email** — search all pages for `contact@helloempathycounseling.com` (it is in the footer and the closing section of each page, and on `contact.html`).
 - **Header, footer and the green closing box** — these repeat on every page, so a change to one needs the same change in each `.html` file.
 - **Colours and fonts** — the variables at the top of `css/style.css`.
 - **Missing content** — search for `TODO (Namika)` to find where each item goes.
