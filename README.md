@@ -9,7 +9,7 @@ The website for Hello Empathy Counseling. A plain static site: no frameworks, no
 - `css/style.css` — site styles
 - `js/main.js` — mobile navigation toggle
 - `assets/brand/` — vector logos (`logo-on-light.svg` for the header, `logo-on-dark.svg` for the footer, `mark.svg` for the heart alone), favicon, share image and brand notes
-- `assets/fonts/` — the site typeface (Outfit), stored with the site
+- `assets/fonts/` — the two typefaces, stored with the site: Cormorant Garamond for large headings, Outfit for everything else
 - `assets/images/` — site photography (`namika.jpg` is the web-sized headshot)
 - `CONTENT-TODO.md` — content still needed from Namika
 

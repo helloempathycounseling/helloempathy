@@ -5,12 +5,15 @@
 
    House rules, so new sections match the rest:
    - Text sizes: h1, h2, h3, body, lead, small. Nothing in between.
-   - Weights: 500 for headings and labels, 400 for text, 600 for buttons only.
+   - Large headings (h1, h2) use the serif. Small headings and all text use Outfit.
+   - Weights: 500 for small headings and labels, 400 for text, 600 for buttons.
    - Corners: 28px for big panels, 12px for small boxes.
    - Lines: 1px grey between items, 2px gold above a group of columns.
    ============================================================ */
 
-/* The font is stored with the site (assets/fonts), so nothing loads from Google. */
+/* Both fonts are stored with the site (assets/fonts), so nothing loads from Google.
+   Cormorant Garamond is for the large headings only. Outfit is for everything else. */
+@font-face { font-family: 'Cormorant Garamond'; src: url("../assets/fonts/cormorant-garamond-latin-wght-normal.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
 @font-face { font-family: 'Outfit'; src: url("../assets/fonts/outfit-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 
 :root {
@@ -28,6 +31,7 @@
   --on-green: #EAF0E8;     /* body text on green */
 
   --font: 'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-heading: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   --width: 1180px;
   --radius: 28px;
   --radius-small: 12px;
@@ -49,8 +53,9 @@ body {
 img { max-width: 100%; height: auto; display: block; }
 
 h1, h2, h3 { margin: 0; font-weight: 500; color: var(--green); text-wrap: balance; }
-h1 { font-size: clamp(2.4rem, 4.6vw, 3.75rem); line-height: 1.08; letter-spacing: -0.025em; }
-h2 { font-size: clamp(2rem, 3.4vw, 2.75rem); line-height: 1.1; letter-spacing: -0.025em; }
+h1, h2 { font-family: var(--font-heading); font-weight: 600; letter-spacing: -0.005em; }
+h1 { font-size: clamp(2.9rem, 5.6vw, 4.6rem); line-height: 1.02; }
+h2 { font-size: clamp(2.4rem, 4.2vw, 3.4rem); line-height: 1.05; }
 h3 { font-size: 1.5rem; line-height: 1.25; letter-spacing: -0.015em; }
 
 p { margin: 0 0 1rem; max-width: 40rem; }
@@ -238,7 +243,7 @@ a:hover { color: var(--green-deep); }
 
 /* ---------- Resources page ---------- */
 .crisis-box { background: var(--green-deep); color: var(--white); border-radius: var(--radius); padding: 2.5rem 3.5rem; }
-.crisis-box h2 { color: var(--white); font-size: 1.5rem; letter-spacing: -0.015em; margin-bottom: 0.75rem; }
+.crisis-box h2 { color: var(--white); font-family: var(--font); font-weight: 500; font-size: 1.5rem; line-height: 1.25; letter-spacing: -0.015em; margin-bottom: 0.75rem; }
 .crisis-box p { color: var(--on-green); }
 .crisis-box ul { list-style: none; margin: 1rem 0 0; padding: 0; }
 .crisis-box a { display: inline-block; padding: 0.55rem 0; color: var(--gold-light); font-weight: 500; }
@@ -311,7 +316,7 @@ footer a:hover { color: var(--white); }
 }
 
 /* ---------- Contact page extras ---------- */
-.h3 { font-size: 1.5rem; line-height: 1.25; letter-spacing: -0.015em; margin-bottom: 0.6rem; }
+.h3 { font-family: var(--font); font-weight: 500; font-size: 1.5rem; line-height: 1.25; letter-spacing: -0.015em; margin-bottom: 0.6rem; }
 .columns-flush { margin-top: 0; }
 .plain-list { margin: 0 0 1rem; padding-left: 1.2rem; }
 .plain-list li + li { margin-top: 0.25rem; }
