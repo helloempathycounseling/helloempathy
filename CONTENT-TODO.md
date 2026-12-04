@@ -38,9 +38,10 @@ The site works without any of these. Each one has a matching
 - [ ] Whether the practice email is on a plan suitable for client email
 
 ## Site backlog (for Rizwan)
-1. Add the domain to Cloudflare and switch nameservers at IONOS (free)
-2. Turn on Cloudflare email forwarding: contact@helloempathycounseling.com to the
-   practice Gmail, then change the address on the site
+Done Dec 4, 2026: DNS moved to Cloudflare (free plan; IONOS is still the registrar).
+contact@ and namika@helloempathycounseling.com forward to the practice Gmail.
+namika@ is the default sending address in Gmail. The site shows the contact@ address.
+
 3. Move hosting from GitHub Pages to Cloudflare Pages
 4. Turn off GitHub Pages and make the repo private
 5. Move the site files into their own folder so project notes are never published
