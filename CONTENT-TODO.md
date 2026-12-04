@@ -3,32 +3,30 @@
 The site works without any of these. Each one has a matching
 `<!-- TODO (Namika): ... -->` comment in the HTML where it would go.
 
-## To confirm (already on the site, carried over from the old one)
+## To confirm (already on the site)
 - [ ] First-person wording ("I'm Namika...") across the site
-- [ ] Free consultation call is offered
+- [ ] The free call is offered, and how long it is
 - [ ] Reply time of one to two business days
 - [ ] In-person sessions in Baltimore
 - [ ] Group counseling is currently offered
-- [ ] The pull quote on the About page
+- [ ] The quote on the About page is hers. If not, remove it.
 - [ ] Naming Created for Greater on the About page
 - [ ] The short topic descriptions on the Services page
-- [ ] FAQ answer: "We go over fees and payment on the free consultation call"
-
-## Placeholder text written for her (replace with her own words)
-- [ ] "I became a counselor because..." paragraph on Home (Meet Namika) and About.
-      Marked in the HTML with `DRAFT (Namika)`.
+- [ ] FAQ answer: "We go over fees and payment on the free call"
+- [ ] Degree names exactly as on her diplomas
+- [ ] Clinical supervision wording (from her Board record: approved 9/2/2026 to
+      supervise LGPCs). Add format and availability. Say if she prefers "LCPC-S".
+- [ ] The vector logo in `assets/brand/` (heart traced from the original artwork)
 
 ## To add when ready
-- [ ] Clinical supervision is now listed (Home, Services, About), worded from her
-      Board record: approved 9/2/2026 to supervise LGPCs. She should add format and
-      availability, and say if she prefers "LCPC-S" after her name.
-- [ ] Session fee, insurance plans, payment and cancellation policy (Home: facts strip and FAQ)
+- [ ] A few lines in her own words on why she does this work (Home and About).
+      Two questions to ask her: why did you choose this work, and what is a
+      first session with you like? Use her answers nearly word for word.
+- [ ] Session fee, insurance plans, payment and cancellation policy
 - [ ] Phone number or online booking link (Contact)
 - [ ] Age range for minors (Home FAQ)
 - [ ] Couples counseling, if offered (Home and Services)
-- [ ] A few lines on why she does this work (About)
-- [ ] Privacy practices and Good Faith Estimate notices, if required
-- [ ] Sign-off on the redrawn vector logo in `assets/brand/` (`logo-on-light.svg`,
-      `logo-on-dark.svg`, `mark.svg`, `icon.svg`). The heart is a vector trace of the original artwork;
-      the wordmark is reset in a matching narrow bold face. All caps or title case is still open.
-- [ ] Photos: her office or telehealth space, a wider portrait, something of Baltimore.
+- [ ] Privacy practices and Good Faith Estimate notices. Check with her board
+      or liability insurer whether these are required on the website.
+- [ ] Photos: her office or telehealth space, a wider portrait, something of Baltimore
+- [ ] Whether the practice email is on a plan suitable for client email

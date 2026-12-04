@@ -1,6 +1,6 @@
 # Hello Empathy Counseling
 
-The website for Hello Empathy Counseling — a static site hosted on **GitHub Pages**.
+The website for Hello Empathy Counseling. A plain static site: no frameworks, no build step.
 
 ## Structure
 
@@ -35,12 +35,17 @@ Then open `http://localhost:8000`.
 
 ## Deployment
 
-The site deploys automatically from the `main` branch via GitHub Pages. The custom domain is configured in `CNAME` (`helloempathycounseling.com`).
+- **Preview:** Cloudflare Pages builds the `redesign-daylight` branch to `helloempathy.pages.dev`. Every push updates it within about a minute.
+- **Live site:** still published from the `main` branch by GitHub Pages (`CNAME` is the GitHub Pages domain file). Nothing reaches the live site until `main` changes.
+- Cloudflare serves pages without the `.html` ending (`/about`), which is why the page addresses in each page head and in `sitemap.xml` are written that way. Links between pages keep `.html` so local preview works.
+- Note: Cloudflare publishes every file in the repo, including this README. Moving the site files into their own folder would stop that; it is not done yet.
 
 ## Notes
 
 - No frameworks or build steps.
 - Mobile-friendly and accessible.
-- Contact uses a plain `mailto:` link — no server required.
+- Contact uses a plain `mailto:` link, with the subject and a few prompts filled in. No server required.
+- The button wording ("Set up a free call") is the same on every page. If you change it, change it everywhere.
+- The brand logo files are `assets/brand/logo-on-light.svg`, `logo-on-dark.svg` and `mark.svg`. `logo.jpg` is the original artwork they were traced from.
 
 - `_headers` tells search engines to ignore the Cloudflare preview address (`pages.dev`). It does not affect the real domain.
