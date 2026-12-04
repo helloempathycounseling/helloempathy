@@ -12,7 +12,11 @@ The site works without any of these. Each one has a matching
 - [ ] The quote on the About page is hers. If not, remove it.
 - [ ] Naming Created for Greater on the About page
 - [ ] The short topic descriptions on the Services page
-- [ ] FAQ answer: "We go over fees and payment on the free 15-minute consultation"
+- [ ] Fees on Services and in the Home FAQ: free 15-minute consultation, $185 first
+      session, $165 each session after (typically 50 minutes), no insurance, receipt
+      for every payment. Proposed by Rizwan on Dec 4, 2026. Namika to confirm.
+- [ ] The Good Faith Estimate line under the fees. Check with her board or liability
+      insurer that this wording is enough and whether a fuller notice is required.
 - [ ] The questions in the pre-filled email (Contact page). The site no longer asks
       people to leave out private health details, so client email will contain them.
 - [ ] Degree names exactly as on her diplomas
@@ -28,7 +32,10 @@ The site works without any of these. Each one has a matching
 - [ ] A few lines in her own words on why she does this work (Home and About).
       Two questions to ask her: why did you choose this work, and what is a
       first session with you like? Use her answers nearly word for word.
-- [ ] Session fee, insurance plans, payment and cancellation policy
+- [ ] Fees for group counseling and supervision
+- [ ] Payment methods (cards, HSA or FSA cards, cash, check) and a cancellation policy
+- [ ] When superbills are set up: add a line on the fees section saying clients with
+      out-of-network benefits can ask for one to send to their insurer
 - [ ] Phone number or online booking link (Contact)
 - [ ] Age range for minors (Home FAQ)
 - [ ] Couples counseling, if offered (Home and Services)
