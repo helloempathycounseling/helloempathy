@@ -285,7 +285,7 @@ footer a:hover { color: var(--white); }
   .section { padding: 3.5rem 0; }
   .split { flex-direction: column; gap: 2rem; }
   .split-intro, .split-body { flex: none; width: 100%; }
-  .split-photo { flex: none; width: 220px; }
+  .split-photo { flex: none; width: 240px; margin: 0 auto; }
 
   .hero { padding: 0 0.75rem; }
   .hero-inner { flex-wrap: wrap; padding: 0 1.5rem; gap: 1.5rem; }
@@ -301,8 +301,10 @@ footer a:hover { color: var(--white); }
   .cta { padding: 2.5rem 1.6rem; }
   .cta::after { width: 220px; height: 220px; right: -50px; bottom: -50px; }
   .crisis-box { padding: 2rem 1.5rem; }
-  .page-header { padding: 1.5rem 0 2.5rem; }
+  .page-header { padding: 1.5rem 0 1.5rem; }
   .page-header .container::after { margin-top: 2.25rem; }
+  .page-header + .section { padding-top: 1rem; }
+  .cta-actions p a { display: block; font-size: 0.95rem; }
   .footer-about img { height: 42px; }
 }
 
