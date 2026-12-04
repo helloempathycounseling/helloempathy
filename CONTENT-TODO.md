@@ -30,6 +30,6 @@ The site works without any of these. Each one has a matching
 - [ ] A few lines on why she does this work (About)
 - [ ] Privacy practices and Good Faith Estimate notices, if required
 - [ ] Sign-off on the redrawn vector logo in `assets/brand/` (`logo-on-light.svg`,
-      `logo-on-dark.svg`, `mark.svg`, `icon.svg`). It keeps the puzzle heart with one
-      piece missing and the narrow bold wordmark.
+      `logo-on-dark.svg`, `mark.svg`, `icon.svg`). The heart is a vector trace of the original artwork;
+      the wordmark is reset in a matching narrow bold face. All caps or title case is still open.
 - [ ] Photos: her office or telehealth space, a wider portrait, something of Baltimore.
