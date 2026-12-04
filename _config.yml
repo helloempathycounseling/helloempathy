@@ -1,6 +1,0 @@
-# GitHub Pages setting: keep project notes off the public website.
-exclude:
-  - README.md
-  - CLAUDE.md
-  - CONTENT-TODO.md
-  - assets/brand/brandnotes.md

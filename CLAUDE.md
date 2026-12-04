@@ -50,17 +50,17 @@ This project is for rebuilding the Hello Empathy website.
 - Keep copy readable and emotionally grounded.
 
 ## Brand and visual direction
-- Use the Hello Empathy logo in `assets/brand/logo.jpg` as the primary brand mark.
+- Use the Hello Empathy logo in `site/assets/brand/logo.jpg` as the primary brand mark.
 - Preserve the existing brand feel: calm, warm, professional, and trustworthy.
 - Use the current green-and-gold color direction as the starting palette for the site.
 - Avoid introducing colors that clash with the logo.
 - Keep the visual style clean, spacious, and human-centered.
 - Do not stretch, distort, or restyle the logo without asking first.
-- Read `assets/brand/brandnotes.md` when making visual or branding decisions.
+- Read `brandnotes.md` (project root) when making visual or branding decisions.
 
 ## Brand asset workflow
-- Keep brand files in `assets/brand/`.
-- Treat `assets/brand/logo.jpg` as the primary logo source unless another file is explicitly designated.
+- Keep brand files in `site/assets/brand/`.
+- Treat `site/assets/brand/logo.jpg` as the primary logo source unless another file is explicitly designated.
 - If additional brand assets are added, prefer reusing them rather than recreating them.
 - Ask before changing logo treatment, brand colors, or typography direction in a major way.
 
@@ -76,4 +76,4 @@ This project is for rebuilding the Hello Empathy website.
 - Suggest the cleanest approach before editing.
 - For UI changes, describe what will change before making edits.
 - For content changes, preserve warmth and clarity.
-- Review `CLAUDE.md` and any relevant files in `assets/brand/` before proposing major design updates.
+- Review `CLAUDE.md` and any relevant files in `site/assets/brand/` before proposing major design updates.
