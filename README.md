@@ -9,6 +9,7 @@ The website for Hello Empathy Counseling — a static site hosted on **GitHub Pa
 - `css/style.css` — site styles
 - `js/main.js` — mobile navigation toggle
 - `assets/brand/` — logos (`logo-on-light.png` for the header, `logo-on-dark.png` for the footer), favicon, share image and brand notes
+- `assets/fonts/` — the two typefaces (Oswald for headings, Outfit for text), stored with the site
 - `assets/images/` — site photography (`namika.jpg` is the web-sized headshot)
 - `CONTENT-TODO.md` — content still needed from Namika
 

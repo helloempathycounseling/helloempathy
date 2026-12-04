@@ -16,9 +16,8 @@
   <meta property="og:image" content="https://helloempathycounseling.com/assets/brand/share.jpg">
   <meta property="og:url" content="https://helloempathycounseling.com/">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/oswald-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script>document.documentElement.className = 'js';</script>
   <link rel="stylesheet" href="css/style.css">
   <script type="application/ld+json">
@@ -42,7 +41,7 @@
   <header class="site-header">
     <nav class="site-nav" aria-label="Main">
       <a href="index.html" class="nav-logo" aria-label="Hello Empathy Counseling, home">
-        <img src="assets/brand/logo-on-light.png" alt="Hello Empathy Counseling" width="234" height="50">
+        <img src="assets/brand/logo-on-dark.png" alt="Hello Empathy Counseling" width="243" height="52">
       </a>
       <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
@@ -52,7 +51,7 @@
         <li><a href="services.html">Services</a></li>
         <li><a href="resources.html">Resources</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a href="contact.html" class="btn">Request a free consultation</a></li>
+        <li><a href="contact.html" class="btn btn-gold">Request a free consultation</a></li>
       </ul>
     </nav>
   </header>
@@ -60,55 +59,60 @@
   <main id="main">
 
     <!-- Top section -->
-    <section aria-labelledby="hero-heading">
+    <section class="hero on-green" aria-labelledby="hero-heading">
       <div class="container hero-inner">
         <div class="hero-text">
-          <span class="label">Counseling in Baltimore and across Maryland</span>
-          <h1 id="hero-heading">You don't have to figure this out alone.</h1>
-          <p class="lead">I'm Namika. I offer a warm, private space to work through anxiety, addiction and life's harder moments, at your pace.</p>
+          <h1 id="hero-heading">Hello. You don't have to figure this out alone.</h1>
+          <p class="lead">I'm Namika, a counselor in Baltimore. I offer a warm, private space to work through anxiety, addiction and life's harder moments, at your pace.</p>
           <div class="button-row">
-            <a href="contact.html" class="btn">Request a free consultation</a>
+            <a href="contact.html" class="btn btn-gold">Request a free consultation</a>
             <a href="services.html" class="text-link">See how I can help</a>
           </div>
-          <ul class="pills">
-            <li>Adults and minors</li>
-            <li>In person in Baltimore</li>
-            <li>Telehealth across Maryland</li>
-          </ul>
         </div>
         <figure class="hero-photo">
           <img class="portrait" src="assets/images/namika.jpg" alt="Namika Zaman Mahmoodi, LCPC" width="720" height="1080" fetchpriority="high">
-          <img class="mark" src="assets/brand/mark-gold.png" alt="" width="92" height="92">
           <figcaption><strong>Namika Zaman Mahmoodi, LCPC</strong><br>Licensed Clinical Professional Counselor</figcaption>
         </figure>
       </div>
     </section>
 
     <!-- Quick facts. TODO (Namika): add "Session fee" and "Insurance" here once set. -->
-    <section class="section-tight" aria-label="At a glance">
+    <section class="facts-wrap" aria-label="At a glance">
       <div class="container">
         <dl class="facts">
           <div><dt>Who I see</dt><dd>Adults and minors</dd></div>
           <div><dt>Where</dt><dd>In person in Baltimore, or online anywhere in Maryland</dd></div>
-          <div><dt>Sessions</dt><dd>One-on-one or group. Individual sessions are typically 50 minutes</dd></div>
+          <div><dt>Sessions</dt><dd>One-on-one or group, typically 50 minutes</dd></div>
           <div><dt>First step</dt><dd>A brief, free consultation call</dd></div>
         </dl>
       </div>
     </section>
 
     <!-- What I can help with -->
-    <section class="section bg-sage" aria-labelledby="help-heading">
-      <div class="container">
-        <h2 id="help-heading">What I can help with</h2>
-        <p class="section-intro">You do not need to know exactly what is wrong before you reach out. These are the things people most often bring.</p>
-        <ul class="tiles">
-          <li><a class="tile" href="services.html#anxiety"><strong>Anxiety and stress</strong>When worry is making daily life harder than it should be.</a></li>
-          <li><a class="tile" href="services.html#addiction"><strong>Addiction and recovery</strong>Support for yourself, or for someone you care about.</a></li>
-          <li><a class="tile" href="services.html#identity"><strong>Self-esteem and identity</strong>Understanding yourself more clearly.</a></li>
-          <li><a class="tile" href="services.html#school"><strong>School and social challenges</strong>Support for children and teens.</a></li>
-          <li><a class="tile" href="services.html#transitions"><strong>Career and life transitions</strong>When something big is changing.</a></li>
-          <li><a class="tile tile-green" href="contact.html"><strong>Not sure it fits?</strong>Reach out and we can talk it through.</a></li>
+    <section class="section" aria-labelledby="help-heading">
+      <div class="container split split-top">
+        <div class="split-intro">
+          <h2 id="help-heading">What I can help with</h2>
+          <p>You do not need to know exactly what is wrong before you reach out. These are the things people most often bring.</p>
+        </div>
+        <ul class="big-list">
+          <li><a href="services.html#anxiety"><strong>Anxiety and stress</strong><span>When worry is making daily life harder than it should be.</span></a></li>
+          <li><a href="services.html#addiction"><strong>Addiction and recovery</strong><span>Support for yourself, or for someone you care about.</span></a></li>
+          <li><a href="services.html#identity"><strong>Self-esteem and identity</strong><span>Understanding yourself more clearly.</span></a></li>
+          <li><a href="services.html#school"><strong>School and social challenges</strong><span>Support for children and teens.</span></a></li>
+          <li><a href="services.html#transitions"><strong>Career and life transitions</strong><span>When something big is changing.</span></a></li>
         </ul>
+      </div>
+    </section>
+
+    <!-- Quote -->
+    <section class="quote-band" aria-label="In Namika's words">
+      <div class="container">
+        <img src="assets/brand/mark-gold.png" alt="" width="72" height="72" loading="lazy">
+        <blockquote>
+          <p>Empathy isn't a technique. It's the ground we stand on together.</p>
+          <cite>Namika Mahmoodi, LCPC</cite>
+        </blockquote>
       </div>
     </section>
 
@@ -116,29 +120,25 @@
     <section class="section" aria-labelledby="about-heading">
       <div class="container split">
         <div class="split-main stack">
-          <span class="label">Meet your counselor</span>
-          <h2 id="about-heading">Hello, I'm Namika.</h2>
+          <h2 id="about-heading">Meet Namika</h2>
           <p>I'm a Licensed Clinical Professional Counselor with graduate training in Clinical Psychology from Johns Hopkins University. I have spent my career working with adults and minors across Baltimore.</p>
           <p>Counseling isn't about being told what to do. It's about having a thoughtful, nonjudgmental partner to help you understand yourself more clearly and move forward with greater confidence.</p>
-          <a href="about.html" class="text-link">More about me and how I work</a>
+          <a href="about.html" class="btn btn-quiet">More about me and how I work</a>
         </div>
-        <aside class="split-side panel" aria-label="Credentials">
-          <span class="label">At a glance</span>
-          <ul>
-            <li>Licensed Clinical Professional Counselor (LCPC)</li>
-            <li>Master's and Post-Master's in Clinical Psychology, Johns Hopkins University</li>
-            <li>Bachelor's degree, University of Maryland, College Park</li>
-            <li>Person-centered and Adlerian approach</li>
-          </ul>
-        </aside>
+        <ul class="credentials split-side" aria-label="Credentials">
+          <li><strong>LCPC</strong>Licensed Clinical Professional Counselor</li>
+          <li><strong>Johns Hopkins University</strong>Master's and Post-Master's in Clinical Psychology</li>
+          <li><strong>University of Maryland, College Park</strong>Bachelor's degree</li>
+          <li><strong>Approach</strong>Person-centered and Adlerian</li>
+        </ul>
       </div>
     </section>
 
     <!-- Ways to work together. TODO (Namika): add couples counseling here if she wants it listed. -->
-    <section class="section bg-white" aria-labelledby="ways-heading">
+    <section class="section bg-sage" aria-labelledby="ways-heading">
       <div class="container">
         <h2 id="ways-heading">Ways to work together</h2>
-        <div class="columns" style="margin-top: 2.25rem">
+        <div class="columns">
           <div class="column">
             <h3>Individual counseling</h3>
             <p>One-on-one sessions shaped around your needs and goals. Available in person in Baltimore and by telehealth across Maryland.</p>
@@ -148,7 +148,7 @@
             <p>A supportive group setting to build connection and practise new skills alongside others who understand. Reach out to ask about current groups.</p>
           </div>
         </div>
-        <p style="margin-top: 2rem"><a href="services.html" class="btn btn-quiet">See all services</a></p>
+        <p class="after"><a href="services.html" class="btn btn-quiet">See all services</a></p>
       </div>
     </section>
 
@@ -156,7 +156,7 @@
     <section class="section" aria-labelledby="steps-heading">
       <div class="container">
         <h2 id="steps-heading">How starting works</h2>
-        <ol class="steps" style="margin-top: 2.25rem">
+        <ol class="steps">
           <li><h3>Send an email</h3><p>Tell me a little about what you are looking for. I reply within one to two business days.</p></li>
           <li><h3>Free consultation call</h3><p>A brief call to answer your questions and see if it feels like a good fit. No commitment required.</p></li>
           <li><h3>First session</h3><p>We meet in person or online, and start wherever you are.</p></li>
@@ -165,30 +165,35 @@
     </section>
 
     <!-- Questions -->
-    <section class="section bg-white" aria-labelledby="faq-heading">
-      <div class="container container-narrow faq">
-        <h2 id="faq-heading" style="margin-bottom: 1.5rem">Questions people ask</h2>
-        <details>
-          <summary>Do you offer online sessions?</summary>
-          <p>Yes. Secure telehealth sessions are available to clients anywhere in Maryland. In-person sessions are available in Baltimore.</p>
-        </details>
-        <details>
-          <summary>Do you work with children and teens?</summary>
-          <p>Yes. I work with both adults and minors. If you are a parent or caregiver, reach out and we can talk about whether it is a good fit for your child.</p>
-        </details>
-        <details>
-          <summary>How long is a session?</summary>
-          <p>Individual sessions are typically 50 minutes.</p>
-        </details>
-        <details>
-          <summary>What about fees and insurance?</summary>
-          <!-- TODO (Namika): replace with the fee, insurance plans and payment details once set. -->
-          <p>We go over fees and payment on the free consultation call, before you decide anything.</p>
-        </details>
-        <details>
-          <summary>What if I need help right now?</summary>
-          <p>This practice does not provide emergency or crisis services. If you are in crisis, call or text <a href="tel:988">988</a> (Suicide &amp; Crisis Lifeline), available 24/7, or go to your nearest emergency room.</p>
-        </details>
+    <section class="section bg-sage" aria-labelledby="faq-heading">
+      <div class="container split split-top">
+        <div class="split-intro">
+          <h2 id="faq-heading">Questions people ask</h2>
+          <p>Something else on your mind? <a href="contact.html">Ask me directly.</a></p>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Do you offer online sessions?</summary>
+            <p>Yes. Secure telehealth sessions are available to clients anywhere in Maryland. In-person sessions are available in Baltimore.</p>
+          </details>
+          <details>
+            <summary>Do you work with children and teens?</summary>
+            <p>Yes. I work with both adults and minors. If you are a parent or caregiver, reach out and we can talk about whether it is a good fit for your child.</p>
+          </details>
+          <details>
+            <summary>How long is a session?</summary>
+            <p>Individual sessions are typically 50 minutes.</p>
+          </details>
+          <details>
+            <summary>What about fees and insurance?</summary>
+            <!-- TODO (Namika): replace with the fee, insurance plans and payment details once set. -->
+            <p>We go over fees and payment on the free consultation call, before you decide anything.</p>
+          </details>
+          <details>
+            <summary>What if I need help right now?</summary>
+            <p>This practice does not provide emergency or crisis services. If you are in crisis, call or text <a href="tel:988">988</a> (Suicide &amp; Crisis Lifeline), available 24/7, or go to your nearest emergency room.</p>
+          </details>
+        </div>
       </div>
     </section>
 

@@ -16,9 +16,8 @@
   <meta property="og:image" content="https://helloempathycounseling.com/assets/brand/share.jpg">
   <meta property="og:url" content="https://helloempathycounseling.com/resources.html">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/oswald-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script>document.documentElement.className = 'js';</script>
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -28,7 +27,7 @@
   <header class="site-header">
     <nav class="site-nav" aria-label="Main">
       <a href="index.html" class="nav-logo" aria-label="Hello Empathy Counseling, home">
-        <img src="assets/brand/logo-on-light.png" alt="Hello Empathy Counseling" width="234" height="50">
+        <img src="assets/brand/logo-on-dark.png" alt="Hello Empathy Counseling" width="243" height="52">
       </a>
       <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
@@ -38,21 +37,20 @@
         <li><a href="services.html">Services</a></li>
         <li><a href="resources.html" aria-current="page">Resources</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a href="contact.html" class="btn">Request a free consultation</a></li>
+        <li><a href="contact.html" class="btn btn-gold">Request a free consultation</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
 
-    <section class="page-header">
+    <section class="page-header on-green">
       <div class="container">
-        <span class="label">Resources</span>
         <h1>Support between sessions, and in a crisis.</h1>
       </div>
     </section>
 
-    <section class="section-tight">
+    <section class="section">
       <div class="container">
         <div class="crisis-box on-green" role="region" aria-labelledby="crisis-heading">
           <h2 id="crisis-heading">If you are in crisis</h2>
@@ -70,7 +68,7 @@
     <section class="section bg-sage" aria-labelledby="self-heading">
       <div class="container">
         <h2 id="self-heading">Self-guided support</h2>
-        <p class="section-intro">Tools you can use between sessions, or while you decide whether counseling is right for you.</p>
+        <p>Tools you can use between sessions, or while you decide whether counseling is right for you.</p>
         <div class="cards">
           <div class="card">
             <h3>Breathing and grounding</h3>

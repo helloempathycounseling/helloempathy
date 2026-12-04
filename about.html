@@ -16,9 +16,8 @@
   <meta property="og:image" content="https://helloempathycounseling.com/assets/brand/share.jpg">
   <meta property="og:url" content="https://helloempathycounseling.com/about.html">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/oswald-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script>document.documentElement.className = 'js';</script>
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -28,7 +27,7 @@
   <header class="site-header">
     <nav class="site-nav" aria-label="Main">
       <a href="index.html" class="nav-logo" aria-label="Hello Empathy Counseling, home">
-        <img src="assets/brand/logo-on-light.png" alt="Hello Empathy Counseling" width="234" height="50">
+        <img src="assets/brand/logo-on-dark.png" alt="Hello Empathy Counseling" width="243" height="52">
       </a>
       <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
@@ -38,23 +37,22 @@
         <li><a href="services.html">Services</a></li>
         <li><a href="resources.html">Resources</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a href="contact.html" class="btn">Request a free consultation</a></li>
+        <li><a href="contact.html" class="btn btn-gold">Request a free consultation</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
 
-    <section class="page-header">
+    <section class="page-header on-green">
       <div class="container">
-        <span class="label">About</span>
         <h1>Hello, I'm Namika.</h1>
         <p>A counselor for adults and minors in Baltimore and across Maryland.</p>
       </div>
     </section>
 
     <!-- Bio. TODO (Namika): review the first-person wording, and add a few lines on why she does this work. -->
-    <section class="section-tight" aria-labelledby="bio-heading">
+    <section class="section" aria-labelledby="bio-heading">
       <div class="container split split-top">
         <div class="split-side">
           <img class="photo-rounded" src="assets/images/namika.jpg" alt="Namika Zaman Mahmoodi, LCPC" width="720" height="1080">
@@ -76,10 +74,10 @@
       </div>
     </section>
 
-    <section class="section bg-white" aria-labelledby="approach-heading">
+    <section class="section bg-sage" aria-labelledby="approach-heading">
       <div class="container">
         <h2 id="approach-heading">How I work</h2>
-        <p class="section-intro">I believe healing happens in safe, collaborative relationships. My work draws on two approaches that fit well together.</p>
+        <p>I believe healing happens in safe, collaborative relationships. My work draws on two approaches that fit well together.</p>
         <div class="columns">
           <div class="column">
             <h3>Person-centered</h3>
@@ -96,7 +94,7 @@
     <section class="section" aria-labelledby="expect-heading">
       <div class="container">
         <h2 id="expect-heading">What to expect</h2>
-        <p class="section-intro">Beginning counseling can feel uncertain. Here is what working together looks like.</p>
+        <p>Beginning counseling can feel uncertain. Here is what working together looks like.</p>
         <ol class="steps">
           <li><h3>You set the pace</h3><p>A welcoming space with no pressure and no judgment.</p></li>
           <li><h3>Clear goals</h3><p>We define them together and revisit them as you grow.</p></li>

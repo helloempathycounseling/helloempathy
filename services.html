@@ -16,9 +16,8 @@
   <meta property="og:image" content="https://helloempathycounseling.com/assets/brand/share.jpg">
   <meta property="og:url" content="https://helloempathycounseling.com/services.html">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/oswald-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script>document.documentElement.className = 'js';</script>
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -28,7 +27,7 @@
   <header class="site-header">
     <nav class="site-nav" aria-label="Main">
       <a href="index.html" class="nav-logo" aria-label="Hello Empathy Counseling, home">
-        <img src="assets/brand/logo-on-light.png" alt="Hello Empathy Counseling" width="234" height="50">
+        <img src="assets/brand/logo-on-dark.png" alt="Hello Empathy Counseling" width="243" height="52">
       </a>
       <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
@@ -38,26 +37,25 @@
         <li><a href="services.html" aria-current="page">Services</a></li>
         <li><a href="resources.html">Resources</a></li>
         <li><a href="contact.html">Contact</a></li>
-        <li><a href="contact.html" class="btn">Request a free consultation</a></li>
+        <li><a href="contact.html" class="btn btn-gold">Request a free consultation</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
 
-    <section class="page-header">
+    <section class="page-header on-green">
       <div class="container">
-        <span class="label">Services</span>
         <h1>Support that meets you where you are.</h1>
         <p>Counseling for adults and minors, in person in Baltimore and by telehealth across Maryland.</p>
       </div>
     </section>
 
     <!-- TODO (Namika): add couples counseling as a third column if she wants it listed. -->
-    <section class="section-tight" aria-labelledby="ways-heading">
+    <section class="section" aria-labelledby="ways-heading">
       <div class="container">
         <h2 id="ways-heading">Ways to work together</h2>
-        <div class="columns" style="margin-top: 2.25rem">
+        <div class="columns" >
           <div class="column">
             <h3>Individual counseling</h3>
             <p class="meta">Adults and minors. In person or telehealth. Typically 50 minutes.</p>
@@ -73,11 +71,11 @@
     </section>
 
     <!-- TODO (Namika): review these short descriptions and add anything specific to how she works with each. -->
-    <section class="section bg-white" aria-labelledby="areas-heading">
+    <section class="section bg-sage" aria-labelledby="areas-heading">
       <div class="container">
         <h2 id="areas-heading">What I can help with</h2>
-        <p class="section-intro">These are the areas I focus on. If yours is not listed, reach out and we can talk about whether I am the right fit.</p>
-        <div>
+        <p>These are the areas I focus on. If yours is not listed, reach out and we can talk about whether I am the right fit.</p>
+        <div class="topics">
           <div class="topic" id="anxiety"><h3>Anxiety and stress</h3><p>When worry, tension or overwhelm are making daily life harder than it should be. We work on understanding what is driving it and on practical ways to manage it.</p></div>
           <div class="topic" id="addiction"><h3>Addiction and recovery</h3><p>Support at any stage, whether you are questioning a habit, working on recovery, or caring about someone who is.</p></div>
           <div class="topic" id="identity"><h3>Self-esteem and identity</h3><p>Making sense of who you are and how you see yourself, and building confidence that holds up.</p></div>
@@ -90,7 +88,7 @@
     <section class="section" aria-labelledby="approach-heading">
       <div class="container">
         <h2 id="approach-heading">How I work</h2>
-        <p class="section-intro">Everything I offer is evidence-informed and adapted to the person in front of me.</p>
+        <p>Everything I offer is evidence-informed and adapted to the person in front of me.</p>
         <div class="columns">
           <div class="column">
             <h3>Person-centered</h3>
@@ -101,7 +99,7 @@
             <p>Practical, goal-oriented and encouraging. We look at patterns in your life and build the skills and confidence to move forward with purpose.</p>
           </div>
         </div>
-        <p style="margin-top: 2rem"><a href="about.html" class="text-link">More about me and how I work</a></p>
+        <p class="after"><a href="about.html" class="btn btn-quiet">More about me and how I work</a></p>
       </div>
     </section>
 
