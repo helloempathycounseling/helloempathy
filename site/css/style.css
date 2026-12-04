@@ -340,9 +340,17 @@ footer a:hover { color: var(--white); }
   .split-bio .split-body { flex: 1 1 0; width: auto; }
   .nav-links li:last-child { align-self: flex-start; }
   .cta, .crisis-box { padding: 2.5rem; }
-  /* Small heart beside the heading */
+}
+
+/* Tablets and wider: small heart beside the heading */
+@media (min-width: 640px) {
   .split-intro-mark { display: flex; align-items: center; gap: 1rem; }
-  .split-mark { order: -1; margin: 0; width: 64px; height: auto; }
+  .split-mark { order: -1; margin: 0; width: 64px; height: auto; flex: none; }
+}
+/* Desktop: the column is too narrow for both on one line, so the heart sits above the heading */
+@media (min-width: 961px) {
+  .split-intro-mark { flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .split-mark { width: 56px; }
 }
 
 /* Phones: one column, photos and the heart centred */

@@ -12,9 +12,14 @@ The site works without any of these. Each one has a matching
 - [ ] The quote on the About page is hers. If not, remove it.
 - [ ] Naming Created for Greater on the About page
 - [ ] The short topic descriptions on the Services page
-- [ ] Fees on Services and in the Home FAQ: free 15-minute consultation, $185 first
-      session, $165 each session after (typically 50 minutes), no insurance, receipt
+- [ ] Fees on Services and in the Home FAQ: free 15-minute consultation, $200 first
+      session, $175 each session after (typically 45 minutes), no insurance, receipt
       for every payment. Proposed by Rizwan on Dec 4, 2026. Namika to confirm.
+- [ ] Payment line: cash, check, Zelle or card. Card payments are not set up yet;
+      confirm the list once they are, and whether HSA or FSA cards work.
+- [ ] Cancellation line: 24 hours' notice, $75 fee for late cancellations and missed
+      sessions. Namika to confirm, and the same terms need to be in the consent form
+      clients sign.
 - [ ] The Good Faith Estimate line under the fees. Check with her board or liability
       insurer that this wording is enough and whether a fuller notice is required.
 - [ ] The questions in the pre-filled email (Contact page). The site no longer asks
@@ -33,7 +38,6 @@ The site works without any of these. Each one has a matching
       Two questions to ask her: why did you choose this work, and what is a
       first session with you like? Use her answers nearly word for word.
 - [ ] Fees for group counseling and supervision
-- [ ] Payment methods (cards, HSA or FSA cards, cash, check) and a cancellation policy
 - [ ] When superbills are set up: add a line on the fees section saying clients with
       out-of-network benefits can ask for one to send to their insurer
 - [ ] Phone number or online booking link (Contact)
