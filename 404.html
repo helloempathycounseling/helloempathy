@@ -3,47 +3,53 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="The page you're looking for couldn't be found.">
-  <title>Page Not Found | Hello Empathy Counseling</title>
-  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
-  <meta name="theme-color" content="#2F5E46">
+  <title>Page not found | Hello Empathy Counseling</title>
+  <meta name="description" content="The page you are looking for could not be found.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <meta name="theme-color" content="#254532">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hello Empathy Counseling">
+  <meta property="og:title" content="Page not found | Hello Empathy Counseling">
+  <meta property="og:description" content="The page you are looking for could not be found.">
+  <meta property="og:image" content="https://helloempathycounseling.com/assets/brand/share.jpg">
+  <meta property="og:url" content="https://helloempathycounseling.com/404.html">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>document.documentElement.className = 'js';</script>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-  <header>
-    <nav aria-label="Main navigation">
-      <a href="index.html" class="nav-logo" aria-label="Hello Empathy Counseling — home">
-        <img src="assets/brand/logo.jpg" alt="Hello Empathy Counseling logo">
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html" class="nav-logo" aria-label="Hello Empathy Counseling, home">
+        <img src="assets/brand/logo-on-light.png" alt="Hello Empathy Counseling" width="234" height="50">
       </a>
-      <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span>
-        <span></span>
-        <span></span>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="nav-links">
-        <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="services.html">Services</a></li>
         <li><a href="resources.html">Resources</a></li>
         <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="btn">Request a free consultation</a></li>
       </ul>
-      <a href="contact.html" class="btn btn-primary nav-cta">Get in Touch</a>
     </nav>
   </header>
 
-  <main>
+  <main id="main">
 
     <section class="section">
-      <div class="container container-narrow text-center">
+      <div class="container container-narrow">
         <h1>Page not found</h1>
-        <p>The page you're looking for doesn't exist or has moved. Let's get you back on track.</p>
-        <div class="section-cta">
-          <a href="index.html" class="btn btn-primary">Return Home</a>
-        </div>
+        <p class="lead" style="margin-top: 1rem">The page you are looking for does not exist or has moved.</p>
+        <p style="margin-top: 2rem"><a href="index.html" class="btn">Back to home</a></p>
       </div>
     </section>
 
@@ -51,20 +57,26 @@
 
   <footer>
     <div class="container footer-inner">
-      <a href="index.html" class="footer-logo" aria-label="Hello Empathy Counseling — home">
-        <img src="assets/brand/logo.jpg" alt="Hello Empathy Counseling logo">
-      </a>
-      <p class="footer-tagline">Empathy-led counseling for adults and minors across Maryland.</p>
-      <nav class="footer-nav" aria-label="Footer navigation">
+      <div class="footer-about">
+        <img src="assets/brand/logo-on-dark.png" alt="Hello Empathy Counseling" width="206" height="44" loading="lazy">
+        <p>Namika Zaman Mahmoodi, LCPC<br>
+        Counseling for adults and minors. In person in Baltimore, and by telehealth across Maryland.<br>
+        <a href="mailto:helloempathycounseling@gmail.com">helloempathycounseling@gmail.com</a></p>
+        <!-- TODO (Namika): add Maryland license number here -->
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
         <a href="resources.html">Resources</a>
         <a href="contact.html">Contact</a>
       </nav>
-      <p class="footer-crisis">If you are in crisis, please call or text <strong>988</strong> (Suicide &amp; Crisis Lifeline), available 24/7.</p>
-      <p class="footer-copy">&copy; 2026 Hello Empathy Counseling. All rights reserved.</p>
+      <div class="footer-crisis">
+        <strong>In crisis?</strong>
+        <p>Call or text <a href="tel:988">988</a> (Suicide &amp; Crisis Lifeline), available 24/7, or go to your nearest emergency room. This practice does not provide emergency or crisis services.</p>
+      </div>
     </div>
+    <div class="container footer-copy">&copy; 2026 Hello Empathy Counseling. All rights reserved.</div>
   </footer>
 
   <script src="js/main.js"></script>

@@ -1,11 +1,13 @@
-// Mobile navigation toggle
+// Mobile menu toggle. (The "js" class is set in each page head so the
+// menu stays visible if scripts are turned off.)
+
 const toggle = document.querySelector('.nav-toggle');
 const links = document.querySelector('.nav-links');
 
 if (toggle && links) {
   toggle.addEventListener('click', () => {
-    const isOpen = toggle.getAttribute('aria-expanded') === 'true';
-    toggle.setAttribute('aria-expanded', String(!isOpen));
-    links.classList.toggle('nav-open');
+    const open = links.classList.toggle('nav-open');
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
   });
 }

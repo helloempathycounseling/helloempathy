@@ -8,15 +8,19 @@ The website for Hello Empathy Counseling — a static site hosted on **GitHub Pa
 - `404.html` — not-found page
 - `css/style.css` — site styles
 - `js/main.js` — mobile navigation toggle
-- `assets/brand/` — logo and brand notes
-- `assets/images/` — site photography (e.g. therapist headshot)
+- `assets/brand/` — logos (`logo-on-light.png` for the header, `logo-on-dark.png` for the footer), favicon, share image and brand notes
+- `assets/images/` — site photography (`namika.jpg` is the web-sized headshot)
+- `CONTENT-TODO.md` — content still needed from Namika
 
 ## Editing common things
 
-- **Contact email** — in `contact.html`, search for the `mailto:` link.
+- **Contact email** — search all pages for `helloempathycounseling@gmail.com` (it is in the footer and the closing section of each page, and on `contact.html`).
+- **Header, footer and the green closing box** — these repeat on every page, so a change to one needs the same change in each `.html` file.
+- **Colours and fonts** — the variables at the top of `css/style.css`.
+- **Missing content** — search for `TODO (Namika)` to find where each item goes.
 - **Therapist bio** — in `about.html` (full bio) and `index.html` (homepage teaser).
 - **Services / specialties** — in `services.html`.
-- **Crisis resources** — appears in the footer of every page and in a banner on `resources.html`.
+- **Crisis resources** — in the footer of every page, the Home FAQ, `contact.html` and the green box on `resources.html`.
 
 ## Local preview
 
