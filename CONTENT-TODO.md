@@ -19,12 +19,11 @@ The site works without any of these. Each one has a matching
       Marked in the HTML with `DRAFT (Namika)`.
 
 ## To add when ready
-- [ ] Clinical supervision as a service, now that she holds her supervisor
-      approval. Needs from her: the exact credential wording, who she
-      supervises (for example LGPCs working toward licensure), format and how to enquire.
+- [ ] Clinical supervision is now listed (Home, Services, About), worded from her
+      Board record: approved 9/2/2026 to supervise LGPCs. She should add format and
+      availability, and say if she prefers "LCPC-S" after her name.
 - [ ] Session fee, insurance plans, payment and cancellation policy (Home: facts strip and FAQ)
 - [ ] Phone number or online booking link (Contact)
-- [ ] Maryland license number (footer)
 - [ ] Age range for minors (Home FAQ)
 - [ ] Couples counseling, if offered (Home and Services)
 - [ ] A few lines on why she does this work (About)
