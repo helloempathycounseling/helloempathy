@@ -40,6 +40,10 @@ Then open `http://localhost:8000`.
 - Cloudflare serves pages without the `.html` ending (`/about`), which is why the page addresses in each page head and in `sitemap.xml` are written that way. Links between pages keep `.html` so local preview works.
 - Note: Cloudflare publishes every file in the repo, including this README. Moving the site files into their own folder would stop that; it is not done yet.
 
+## After changing css/style.css or js/main.js
+
+Each page links to them as `css/style.css?v=3` and `js/main.js?v=3`. Raise that number in every `.html` file (search for `?v=`) so returning visitors get the new version straight away, not a saved copy of the old one.
+
 ## Notes
 
 - No frameworks or build steps.
