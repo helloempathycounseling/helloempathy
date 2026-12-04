@@ -88,7 +88,7 @@ a:hover { color: var(--green-deep); }
 .stack > * + * { margin-top: 1.25rem; }
 .after { margin-top: 2rem; }
 .nowrap { white-space: nowrap; }
-.fine-print { font-size: 0.95rem; color: var(--green-mid); margin-top: 1.5rem; }
+.fine-print { font-size: 0.95rem; color: var(--green-mid); margin-top: 1.5rem; max-width: none; }
 .fine-print a { color: inherit; }
 
 /* Heading on the left, content on the right */
@@ -227,13 +227,8 @@ a:hover { color: var(--green-deep); }
 
 /* ---------- Closing call to action (the other green panel) ---------- */
 .cta {
-  position: relative; overflow: hidden;
   background: var(--green); color: var(--white); border-radius: var(--radius); padding: 4rem 3.5rem;
   display: flex; flex-wrap: wrap; gap: 2.5rem 3rem; align-items: center; justify-content: space-between;
-}
-.cta::after {
-  content: ""; position: absolute; right: -70px; top: -110px; width: 260px; height: 260px;
-  background: url("../assets/brand/mark.svg") center / contain no-repeat; opacity: 0.1; pointer-events: none;
 }
 .cta h2 { color: var(--white); }
 .cta-text { flex: 1 1 24rem; min-width: 0; position: relative; z-index: 1; }
@@ -249,7 +244,6 @@ a:hover { color: var(--green-deep); }
 .page-header { padding: 2.5rem 0 3rem; }
 .page-header .container::after { content: ""; display: block; border-bottom: 1px solid var(--line); margin-top: 3rem; }
 .page-header p { margin-top: 1rem; font-size: 1.25rem; line-height: 1.5; max-width: 38rem; }
-.page-header .btn { font-size: 1.125rem; }
 /* Contact: the gold column lines follow straight after, so no grey line. */
 .page-header-plain .container::after { display: none; }
 /* A page that is only a heading (404). */
@@ -269,9 +263,14 @@ a:hover { color: var(--green-deep); }
 .crisis-box a { display: inline-block; padding: 0.55rem 0; color: var(--gold-light); font-weight: 500; }
 .crisis-box a:hover { color: var(--white); }
 @media (min-width: 961px) {
-  .crisis-box { display: grid; grid-template-columns: 7fr 5fr; column-gap: 4rem; align-items: center; }
+  .crisis-box { display: grid; grid-template-columns: 7fr 5fr; column-gap: 4rem; align-items: start; }
   .crisis-box h2, .crisis-box p { grid-column: 1; }
-  .crisis-box ul { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
+  .crisis-box ul { grid-column: 2; grid-row: 2; margin: -0.45rem 0 0; }
+  /* Keeps the three service descriptions starting level. */
+  .column .meta { min-height: 3.2em; }
+  /* Footer links start on the same line as the right-hand column above. */
+  .footer-inner { display: grid; grid-template-columns: calc((100% - 5rem) * 5 / 12) max-content 1fr; gap: 2.5rem 5rem; }
+  .footer-crisis { max-width: none; }
 }
 .link-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .link-list li { border-bottom: 1px solid var(--line); }
@@ -323,9 +322,7 @@ footer a:hover { color: var(--white); }
   .facts > div { border-left: 0; padding: 0; }
   .steps, .columns { grid-template-columns: 1fr; gap: 1.5rem; }
   .cta { padding: 2.5rem 1.6rem; }
-  .cta::after { width: 200px; height: 200px; right: -55px; top: -85px; }
   .cta-actions { align-items: flex-start; }
-  .cta-actions p a { display: block; font-size: 0.95rem; }
   .crisis-box { padding: 2rem 1.5rem; }
   .page-header { padding: 1.5rem 0 1.5rem; }
   .page-header .container::after { margin-top: 2.25rem; }
@@ -339,9 +336,13 @@ footer a:hover { color: var(--white); }
 /* Tablets: photo beside the text, menu button at its natural width */
 @media (min-width: 640px) and (max-width: 960px) {
   .split-bio { flex-direction: row; gap: 2.5rem; }
-  .split-bio .split-photo { flex: 0 0 220px; }
+  .split-bio .split-photo { flex: 0 0 220px; position: sticky; top: 1.5rem; }
   .split-bio .split-body { flex: 1 1 0; width: auto; }
   .nav-links li:last-child { align-self: flex-start; }
+  .cta, .crisis-box { padding: 2.5rem; }
+  /* Small heart beside the heading */
+  .split-intro-mark { display: flex; align-items: center; gap: 1rem; }
+  .split-mark { order: -1; margin: 0; width: 64px; height: auto; }
 }
 
 /* Phones: one column, photos and the heart centred */
@@ -352,6 +353,8 @@ footer a:hover { color: var(--white); }
   .split-photo { flex: none; width: 240px; margin: 0 auto; }
   .split-intro-mark { display: flex; flex-direction: column; }
   .split-mark { order: -1; margin: 0 auto 1.25rem; }
+  .split-bio { gap: 2rem; }
+  .cta-actions p a { font-size: 0.95rem; }
 }
 
 @media (max-width: 420px) {
@@ -362,7 +365,8 @@ footer a:hover { color: var(--white); }
 /* Smallest phones: keep buttons and the email address on one line */
 @media (max-width: 370px) {
   .btn { padding: 0.75rem 1rem; font-size: 1rem; }
-  .cta { padding: 2.25rem 1.1rem; }
+  .cta { padding: 2.25rem 0.9rem; }
+  .cta-actions .btn { align-self: stretch; padding-left: 0.5rem; padding-right: 0.5rem; white-space: nowrap; }
   .cta-actions p a, footer a, .page-header .button-row a:not(.btn) { font-size: 0.9rem; }
 }
 
