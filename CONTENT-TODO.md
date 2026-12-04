@@ -5,14 +5,16 @@ The site works without any of these. Each one has a matching
 
 ## To confirm (already on the site)
 - [ ] First-person wording ("I'm Namika...") across the site
-- [ ] The free call is offered, and how long it is
+- [ ] The free consultation is 15 minutes
 - [ ] Reply time of one to two business days
 - [ ] In-person sessions in Baltimore
 - [ ] Group counseling is currently offered
 - [ ] The quote on the About page is hers. If not, remove it.
 - [ ] Naming Created for Greater on the About page
 - [ ] The short topic descriptions on the Services page
-- [ ] FAQ answer: "We go over fees and payment on the free call"
+- [ ] FAQ answer: "We go over fees and payment on the free 15-minute consultation"
+- [ ] The questions in the pre-filled email (Contact page). The site no longer asks
+      people to leave out private health details, so client email will contain them.
 - [ ] Degree names exactly as on her diplomas
 - [ ] Clinical supervision wording (from her Board record: approved 9/2/2026 to
       supervise LGPCs). Add format and availability. Say if she prefers "LCPC-S".
