@@ -20,6 +20,10 @@ The site works without any of these. Each one has a matching
       supervise LGPCs). Add format and availability. Say if she prefers "LCPC-S".
 - [ ] The vector logo in `assets/brand/` (heart traced from the original artwork)
 
+## Placeholder wording written for her (marked DRAFT in the HTML)
+- [ ] "Why Hello Empathy" section on About (the puzzle heart with one piece missing)
+- [ ] "Empathy comes first..." line under Meet Namika on Home
+
 ## To add when ready
 - [ ] A few lines in her own words on why she does this work (Home and About).
       Two questions to ask her: why did you choose this work, and what is a
@@ -32,3 +36,12 @@ The site works without any of these. Each one has a matching
       or liability insurer whether these are required on the website.
 - [ ] Photos: her office or telehealth space, a wider portrait, something of Baltimore
 - [ ] Whether the practice email is on a plan suitable for client email
+
+## Site backlog (for Rizwan)
+1. Add the domain to Cloudflare and switch nameservers at IONOS (free)
+2. Turn on Cloudflare email forwarding: contact@helloempathycounseling.com to the
+   practice Gmail, then change the address on the site
+3. Move hosting from GitHub Pages to Cloudflare Pages
+4. Turn off GitHub Pages and make the repo private
+5. Move the site files into their own folder so project notes are never published
+6. Transfer the domain registration from IONOS (renewal is August 20, 2027)
