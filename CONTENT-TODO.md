@@ -22,8 +22,10 @@ The site works without any of these. Each one has a matching
       clients sign.
 - [ ] The Good Faith Estimate section on Services (wording supplied by Rizwan,
       Dec 4, 2026). Namika to confirm with her board or liability insurer.
-- [ ] Telehealth only for now. The site says in-person sessions are coming soon and
-      that groups start once in-person sessions begin. Update both when she has a room.
+- [ ] Telehealth only for now. The site says in-person sessions are coming soon.
+      Update when she has a room.
+- [ ] Groups: Services says no group is running yet and invites people to email
+      what they are looking for. Update when a group has a topic and a start date.
 - [ ] The questions in the pre-filled email (Contact page). The site no longer asks
       people to leave out private health details, so client email will contain them.
 - [ ] Degree names exactly as on her diplomas
