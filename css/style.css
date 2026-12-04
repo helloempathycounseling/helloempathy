@@ -69,8 +69,6 @@ a:hover { color: var(--green-deep); }
 }
 .skip-link:focus { top: 1rem; color: var(--white); }
 
-.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-
 /* ---------- Layout helpers ---------- */
 .container { max-width: var(--width); margin: 0 auto; padding: 0 1.5rem; }
 .section { padding: 5rem 0; }
@@ -250,10 +248,7 @@ a:hover { color: var(--green-deep); }
 .link-list a { display: block; padding: 1rem 0; }
 
 /* ---------- Contact page ---------- */
-.email-big { font-size: clamp(1.05rem, 4.9vw, 2rem); font-weight: 500; letter-spacing: -0.015em; line-height: 1.25; overflow-wrap: anywhere; }
 .note { background: var(--sage); border-radius: var(--radius-small); padding: 1rem 1.25rem; font-size: 0.95rem; max-width: 40rem; }
-.panel { border-top: 2px solid var(--gold); padding-top: 1.25rem; }
-.panel h3 { margin-bottom: 0.6rem; }
 
 /* ---------- Footer ---------- */
 footer { background: var(--green-deep); color: #EDE7D6; font-size: 1rem; }
@@ -315,5 +310,9 @@ footer a:hover { color: var(--white); }
   * { transition: none !important; animation: none !important; }
 }
 
-/* Keeps the hidden heading on the contact page from adding a gap. */
-.visually-hidden + * { margin-top: 0; }
+/* ---------- Contact page extras ---------- */
+.h3 { font-size: 1.5rem; line-height: 1.25; letter-spacing: -0.015em; margin-bottom: 0.6rem; }
+.columns-flush { margin-top: 0; }
+.plain-list { margin: 0 0 1rem; padding-left: 1.2rem; }
+.plain-list li + li { margin-top: 0.25rem; }
+.page-header .button-row a:not(.btn) { overflow-wrap: anywhere; }

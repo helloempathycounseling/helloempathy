@@ -17,15 +17,3 @@ if (toggle && links) {
     }
   });
 }
-
-// "Copy address" button on the contact page.
-document.querySelectorAll('[data-copy]').forEach((button) => {
-  button.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(button.dataset.copy);
-      button.textContent = 'Copied';
-    } catch (err) {
-      button.textContent = button.dataset.copy;
-    }
-  });
-});

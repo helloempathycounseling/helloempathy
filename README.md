@@ -45,7 +45,7 @@ Then open `http://localhost:8000`.
 - No frameworks or build steps.
 - Mobile-friendly and accessible.
 - Contact uses a plain `mailto:` link, with the subject and a few prompts filled in. No server required.
-- The button wording ("Set up a free call") is the same on every page. If you change it, change it everywhere.
+- The button wording ("Schedule a free consultation") is the same on every page. If you change it, change it everywhere.
 - The brand logo files are `assets/brand/logo-on-light.svg`, `logo-on-dark.svg` and `mark.svg`. `logo.jpg` is the original artwork they were traced from.
 
 - `_headers` tells search engines to ignore the Cloudflare preview address (`pages.dev`). It does not affect the real domain.
